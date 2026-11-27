@@ -1,0 +1,31 @@
+# Compiled binaries
+*.exe
+*.obj
+*.o
+*.out
+*.pdb
+*.ilk
+*.lib
+*.exp
+
+# Build directories
+build/
+bin/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE files
+.vscode/
+.idea/
+.vs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
